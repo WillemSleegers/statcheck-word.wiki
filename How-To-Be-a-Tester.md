@@ -22,6 +22,8 @@ In short:
 - Use the test document to play around with the add-in
 - Use one of your own manuscripts to test out the add-in
 
+Additionally, we are interested in whether it is clear how you should use the app and interpret the output. 
+
 What should you do if you found an issue?
 
 - Go to the Issues page here on Github. Check if your issue is already among the reported issues. If not, click on New Issue to report yours. 
