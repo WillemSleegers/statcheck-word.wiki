@@ -26,7 +26,7 @@ In not-so-short:
 1. Create a folder somewhere on your computer and put the manifest file into this folder.
 2. Right-click on the folder and select Properties. Then go to the Share tab of the properties window.
 3. Share the folder; make sure you have Read/Write permissions.
-4. Once it says that the folder is shared, copy the path to the folder. It should be visible in this window and should look something like '\\willemsleegers\statcheck'.
+4. Once it says that the folder is shared, copy the path to the folder. It should be visible in this window and should look something like `\\willemsleegers\statcheck`.
 5. Open Word and go to File -> Options -> Trust Center -> Trust Center Settings -> Trusted Add-in Catalogs.
 6. In the Catalog Url box, enter the path to the folder you created.
 7. Select the checkbox under 'Show in Menu'.
