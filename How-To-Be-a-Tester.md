@@ -40,16 +40,33 @@ You have now, hopefully successfully, installed the add-in.
 
 # Test Instructions
 
-- We are primarily interested in the functionality of the app. In other words, does it work? 
-- Use the test document to play around with the add-in
-- Use one of your own manuscripts to test out the add-in
+We are primarily interested in the functionality of the add-in. In other words, does it work? Examples of possible bugs include:
+- Error messages
+- Non-functional UI elements (e.g., clicking on a button doesn't do anything)
+- Incorrect results (e.g., statcheck says something is inconsistent but it actually is).
 
-Additionally, we are interested in whether it is clear how you should use the app and interpret the output. 
+If you find any of these bugs, please report them to us (see below). You can start your testing with a test document we created. You can find this document in the 'doc' folder of this repository (which you probably downloaded in a previous step).
+
+After testing out the test document, you can also test the add-in with some of your own manuscripts. Please note that statcheck does not detect all statistics. This means it is not necessarily a bug that statcheck does not detect a particular line of statistics. If you think statcheck should be able to detect it, please let us know.
+
+Besides testing whether the add-in works correctly, we are also interested in whether the add-in is easy to use. Is it clear how you should use the add-in? Is the output clear? Is it clear where to find the information you need? Is it clear what each button does? If you think something is not clear and can be improved, please let us know.
+
+Finally, we are interested in whether the add-in looks nice. Admittedly, we are not very great at UI design, but if you have any concrete suggestions about how to improve the looks of the add-in, we would love to know.
+
+In summary, we are interested in the following questions:
+1. Does the add-in work correctly?
+2. Is it easy to use?
+3. Does it look nice?
+
+If you have feedback about any of these issues, please let us know.
 
 # Report feedback
 
-What should you do if you found an issue?
+If you found a bug or if you have other types of feedback you want to share with us, please create an issue here in GitHub. 
 
-- Go to the Issues page here on Github. Check if your issue is already among the reported issues. If not, click on New Issue to report yours. 
-- When creating an issue, please report the necessary steps to reproduce the issue if possible. Let us know what you expected to see and what happens instead.
+Creating an issue is fairly easy:
+1. Go to the [Issues](https://github.com/WillemSleegers/statcheck-word/issues) page here on GitHub
+2. Check if your issue is already among the reported issues. If not, click on New Issue to report yours. 
+3. When creating an issue, please report the necessary steps to reproduce the issue if possible and if applicable. Let us know what you expected to see and what happens instead. 
 
+That's it! We'll get notifications about each issue and we'll work on addressing them right away. 
