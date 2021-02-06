@@ -1,3 +1,5 @@
+**Work in progress! This page is not yet finished and not all of the steps below currently work. Stay tuned for an update soon.**
+
 Thank you for helping us improve the statcheck Word add-in by wanting to test it out! We want to make this as easy for you as possible, so below we provide some useful information about how to get started.
 
 # Installation
