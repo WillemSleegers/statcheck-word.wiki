@@ -66,7 +66,7 @@ If you found a bug or if you have other types of feedback you want to share with
 
 Creating an issue is fairly easy:
 1. Go to the [Issues](https://github.com/WillemSleegers/statcheck-word/issues) page here on GitHub
-2. Check if your issue is already among the reported issues. If not, click on New Issue to report yours. 
+2. Check if your issue is already among the reported issues. If not, click on 'New Issue' to report yours. 
 3. When creating an issue, please report the necessary steps to reproduce the issue if possible and if applicable. Let us know what you expected to see and what happens instead. 
 
 That's it! We'll get notifications about each issue and we'll work on addressing them right away. 
