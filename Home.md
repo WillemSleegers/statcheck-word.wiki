@@ -1,6 +1,4 @@
-Welcome to the statcheck Word add-in wiki!
-
-Here you can find more information about the statcheck Word add-in.
+Welcome to the statcheck Word add-in wiki! Here you can find more information about the statcheck Word add-in.
 
 # Development
 
