@@ -44,7 +44,7 @@ You have now, hopefully successfully, installed the add-in.
 
 ## Step 3: Start testing!
 
-# Test Instructions
+### Test Instructions
 
 We are primarily interested in the functionality of the add-in. In other words, does it work? Examples of possible bugs include:
 - Error messages
@@ -66,7 +66,7 @@ In summary, we are interested in the following questions:
 
 If you have feedback about any of these issues, please let us know.
 
-# Report feedback
+## Step 4: Report feedback
 
 If you found a bug or if you have other types of feedback you want to share with us, please create an issue here in GitHub. 
 
