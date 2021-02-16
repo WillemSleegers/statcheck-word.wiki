@@ -40,11 +40,11 @@ In not-so-short:
 9. Open Word again and go to Insert -> My Add-ins. Here, choose SHARED FOLDER at the top of the Office Add-ins dialog box.
 10. Select the add-in and choose Add to insert it. The add-in should be titled 'statcheck-uvt-test'.
 
-You have now, hopefully successfully, installed the add-in.
-
 ## Step 3: Start testing!
 
-### Test Instructions
+You have now, hopefully successfully, installed the add-in. This means you can start to test out the add-in. Please see the section below for some instructions on what to pay attention to and what to do in case you find a bug, missing feature, or anything you'd like to comment on.
+
+# Testing
 
 We are primarily interested in the functionality of the add-in. In other words, does it work? Examples of possible bugs include:
 - Error messages
@@ -66,13 +66,13 @@ In summary, we are interested in the following questions:
 
 If you have feedback about any of these issues, please let us know.
 
-## Step 4: Report feedback
+## Report feedback
 
 If you found a bug or if you have other types of feedback you want to share with us, please create an issue here in GitHub. 
 
 Creating an issue is fairly easy:
 1. Go to the [Issues](https://github.com/WillemSleegers/statcheck-word/issues) page here on GitHub
 2. Check if your issue is already among the reported issues. If not, click on 'New Issue' to report yours. 
-3. When creating an issue, please report the necessary steps to reproduce the issue if possible and if applicable. Let us know what you expected to see and what happens instead. 
+3. When you create an issue, please report the necessary steps to reproduce the issue if possible and if applicable. Let us know what you expected to see and what happens instead. Or, if you simply have some feedback to share with us, also feel free to make an issue.
 
 That's it! We'll get notifications about each issue and we'll work on addressing them right away. 
