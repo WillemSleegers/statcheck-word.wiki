@@ -22,4 +22,4 @@ Welcome to the statcheck Word add-in wiki! Here you can find more information ab
 
 # Development
 
-Are you interested in helping us test statcheck? Then check out the ['How To Be a Tester'](https://github.com/WillemSleegers/statcheck-word/wiki/How-To-Be-a-Tester) page.
+Are you interested in helping us test statcheck? Then check out the ['How To Be a Tester'](https://github.com/WillemSleegers/statcheck-word/wiki/How-To-Be-a-Tester) page. This page contains instructions for how to install the development version of the add-in and what to pay attention to as a tester.
