@@ -16,7 +16,7 @@ The next step is to install the manifest file so that Word knows where to find i
 
 ### Mac
 
-You can find instructions on how to install the manifest file <a href="https://docs.microsoft.com/en-us/office/dev/add-ins/testing/sideload-an-office-add-in-on-ipad-and-mac#sideload-an-add-in-in-office-on-mac" target="_blank">here</a>.
+You can find instructions on how to install the manifest file [here](https://docs.microsoft.com/en-us/office/dev/add-ins/testing/sideload-an-office-add-in-on-ipad-and-mac#sideload-an-add-in-in-office-on-mac).
 
 In short:
 1. Go to `/Users/<username>/Library/Containers/com.microsoft.Word/Data/Documents/` and open the folder called 'wef'. If the folder does not exist, create it with a right-click in the folder and select 'New Folder'. 
