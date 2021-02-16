@@ -25,16 +25,17 @@ In short:
 Installing the manifest file in Windows is a bit more convoluted. Thankfully, Microsoft made a video explaining how to do it, which you can find [here](https://www.youtube.com/watch?v=XXsAw2UUiQo). You can also find the written instructions on this [page](https://docs.microsoft.com/en-us/office/dev/add-ins/testing/create-a-network-shared-folder-catalog-for-task-pane-and-content-add-ins).
 
 In not-so-short:
-1. Create a folder somewhere on your computer and put the manifest file into this folder.
-2. Right-click on the folder and select Properties. Then go to the Share tab of the properties window.
-3. Share the folder; make sure you have Read/Write permissions.
-4. Once it says that the folder is shared, copy the path to the folder. It should be visible in this window and should look something like `\\willemsleegers\statcheck`.
-5. Open Word and go to File -> Options -> Trust Center -> Trust Center Settings -> Trusted Add-in Catalogs.
-6. In the Catalog Url box, enter the path to the folder you created.
-7. Select the checkbox under 'Show in Menu'.
-8. Choose OK to close the settings window and restart Word.
-9. Open Word again and go to Insert -> My Add-ins. Here, choose SHARED FOLDER at the top of the Office Add-ins dialog box.
-10. Select the add-in and choose Add to insert it. The add-in should be titled 'statcheck-uvt-test'.
+1. Download the necessary files (see instructions above)
+3. Create a folder somewhere on your computer and put the manifest file into this folder.
+4. Right-click on the folder and select Properties. Then go to the Share tab of the properties window.
+5. Share the folder; make sure you have Read/Write permissions.
+6. Once it says that the folder is shared, copy the path to the folder. It should be visible in this window and should look something like `\\willemsleegers\statcheck`.
+7. Open Word and go to File -> Options -> Trust Center -> Trust Center Settings -> Trusted Add-in Catalogs.
+8. In the Catalog Url box, enter the path to the folder you created.
+9. Select the checkbox under 'Show in Menu'.
+10. Choose OK to close the settings window and restart Word.
+11. Open Word again and go to Insert -> My Add-ins. Here, choose SHARED FOLDER at the top of the Office Add-ins dialog box.
+12. Select the add-in and choose Add to insert it. The add-in should be titled 'statcheck-uvt-test'.
 
 You have now, hopefully successfully, installed the add-in.
 
@@ -47,7 +48,7 @@ We are primarily interested in the functionality of the add-in. In other words, 
 
 If you find any of these bugs, please report them to us (see below). You can start your testing with a test document we created. You can find this document in the 'doc' folder of this repository (which you probably downloaded in a previous step).
 
-After testing out the test document, you can also test the add-in with some of your own manuscripts. Please note that statcheck does not detect all statistics. This means it is not necessarily a bug that statcheck does not detect a particular line of statistics. If you think statcheck should be able to detect it, please let us know.
+After testing out the test document, you can also test the add-in with some of your own manuscripts. Please note that statcheck does not detect all statistics. This means it is not necessarily a bug that statcheck does not detect a particular line of statistics. For example, results that are not reported in APA style are not detected by design (for details on what statcheck can and cannot detect, see the [manual](https://rpubs.com/michelenuijten/statcheckmanual)). If you think statcheck should be able to detect it, please let us know.
 
 Besides testing whether the add-in works correctly, we are also interested in whether the add-in is easy to use. Is it clear how you should use the add-in? Is the output clear? Is it clear where to find the information you need? Is it clear what each button does? If you think something is not clear and can be improved, please let us know.
 
