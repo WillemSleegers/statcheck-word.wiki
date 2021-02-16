@@ -1,14 +1,14 @@
-**Work in progress! This page is not yet finished and not all of the steps below currently work. Stay tuned for an update soon.**
-
 Thank you for helping us improve the statcheck Word add-in by wanting to test it out! We want to make this as easy for you as possible, so below we provide some useful information about how to get started.
 
 # Setup
 
 ## Step 1: Download the necessary files
 
-To test the add-in, you need to install add-in on your computer. This means you first need a manifest file. This is the file that represents the add-in and will need to be installed on your computer. Unfortunately, GitHub does not let you download individual files very easily, so the best way is to download all the files of this repository. You can do that by going to the Code page of this repository, click on the Code button, and then on 'Download ZIP'. Alternatively, you can click [here](https://github.com/WillemSleegers/statcheck-word/archive/master.zip).
+To test the add-in, you need to download a few files. For one, you need a so-called manifest file. This is the file that represents the add-in and will need to be installed on your computer. You should also download our test Word document. This document contains some instructions and examples of statistical tests that can be used to test the add-in.
 
-Once the ZIP file is downloaded, unzip it, and navigate to the manifests folder. Here you will find multiple manifest files. The one we want you to use for testing is called 'manifest-statcheck-uvt-test.xml'.
+Unfortunately, GitHub does not let you download individual files very easily, so the best way is to download all the files of this repository. You can do that by going to the Code page of this repository, click on the Code button, and then on 'Download ZIP'. Alternatively, you can click [here](https://github.com/WillemSleegers/statcheck-word/archive/master.zip).
+
+Once the ZIP file is downloaded, unzip it, and navigate to the manifests folder. Here you will find multiple manifest files. The one we want you to use for testing is called 'manifest-statcheck-uvt-test.xml'. Additionally, you can find the test document in the folder called 'doc'. 
 
 ## Step 2: Install the manifest file
 
@@ -16,7 +16,7 @@ The next step is to install the manifest file so that Word knows where to find i
 
 ### Mac
 
-You can find instructions on how to install the manifest file [here](https://docs.microsoft.com/en-us/office/dev/add-ins/testing/sideload-an-office-add-in-on-ipad-and-mac#sideload-an-add-in-in-office-on-mac).
+You can find Microsoft's instructions on how to install the manifest file [here](https://docs.microsoft.com/en-us/office/dev/add-ins/testing/sideload-an-office-add-in-on-ipad-and-mac#sideload-an-add-in-in-office-on-mac).
 
 In short:
 1. Go to `/Users/<username>/Library/Containers/com.microsoft.Word/Data/Documents/` and open the folder called 'wef'. If the folder does not exist, create it with a right-click in the folder and select 'New Folder'. 
