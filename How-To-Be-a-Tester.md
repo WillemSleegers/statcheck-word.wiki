@@ -6,7 +6,7 @@ Thank you for helping us improve the statcheck Word add-in by wanting to test it
 
 ## Step 1: Download the necessary files
 
-To test the add-in, you need to install add-in on your computer. This means you first need a manifest file. This is the file that represents the add-in and will need to be installed on your computer. Unfortunately, GitHub does not let you download individual files very easily, so the best way is to download all the files of this repository. You can do that by going to the Code page of this repository, click on the Code button, and then on 'Download ZIP'. Alternatively, you can click [here](https://github.com/WillemSleegers/statcheck-word/archive/master.zip).
+To test the add-in, you need to install add-in on your computer. This means you first need a manifest file. This is the file that represents the add-in and will need to be installed on your computer. Unfortunately, GitHub does not let you download individual files very easily, so the best way is to download all the files of this repository. You can do that by going to the Code page of this repository, click on the Code button, and then on 'Download ZIP'. Alternatively, you can click <a href="https://github.com/WillemSleegers/statcheck-word/archive/master.zip" target="_blank">here</a>.
 
 Once the ZIP file is downloaded, unzip it, and navigate to the manifests folder. Here you will find multiple manifest files. The one we want you to use for testing is called 'manifest-statcheck-uvt-test.xml'.
 
