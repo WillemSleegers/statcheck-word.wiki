@@ -1,6 +1,6 @@
 Welcome to the statcheck Word add-in wiki! Here you can find more information about statcheck in general, how to use the development version of the statcheck Word add-in, and how to be a tester.
 
-# Related links
+# Some useful links
 - [The statcheck manual](https://rpubs.com/michelenuijten/statcheckmanual):
   Detailed instruction manual with information on what statcheck can and
   cannot do, information on how to install and use the statcheck R package,
