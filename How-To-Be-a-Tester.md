@@ -1,4 +1,4 @@
-Thank you for helping us improve the statcheck Word add-in by wanting to test it out! We want to make this as easy for you as possible, so below we provide some useful information about how to get started.
+Thank you for helping us improve the statcheck Word add-in by testing it out! We want to make this as easy for you as possible, so below we provide some useful information about how to get started.
 
 # Setup
 
